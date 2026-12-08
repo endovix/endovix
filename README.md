@@ -9,8 +9,6 @@ Protocol-level blockchain engineer building decentralized systems, high-performa
 
 **Nᴏᴡ:** ʙᴜɪʟᴅɪɴɢ ᴘʀᴇᴅɪᴄᴛɪᴏɴ ᴍᴀʀᴋᴇᴛ ᴛʀᴀᴅɪɴɢ ᴛᴏᴏʟs ᴏɴ [Pᴏʟʏᴍᴀʀᴋᴇᴛ](ʜᴛᴛᴘs://ᴘᴏʟʏᴍᴀʀᴋᴇᴛ.ᴄᴏᴍ) ᴀɴᴅ [Kᴀʟsʜɪ](ʜᴛᴛᴘs://ᴋᴀʟsʜɪ.ᴄᴏᴍ).
 
-Cʜᴇᴄᴋ ᴏɴᴇ : https://polymarket.com/@uninformedfloww
-
 Lᴇᴛ’s ʙᴜɪʟᴅ ᴀ ʙᴏᴛ sᴍᴀʀᴛᴇʀ ᴛʜᴀɴ ᴜs—ᴀɴᴅ ᴍᴀᴋᴇ ɪᴛ ᴘᴀʏ ᴛʜᴇ ʀᴇɴᴛ💸
 
 Bᴏᴏᴋ ᴀ ᴄᴀʟʟ ʜᴇʀᴇ: https://calendly.com/endovix/30min
